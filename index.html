@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rental Yield Calculator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>🏡 Rental Yield Calculator</h1>
+    <p>Calculate ROI, Rental Yield, and Payback Period for your property.</p>
+
+    <div class="form-group">
+      <label>Property Price (₹):</label>
+      <input type="number" id="price" placeholder="Enter property price">
+    </div>
+
+    <div class="form-group">
+      <label>Monthly Rent (₹):</label>
+      <input type="number" id="rent" placeholder="Enter monthly rent">
+    </div>
+
+    <div class="form-group">
+      <label>Annual Expenses (₹):</label>
+      <input type="number" id="expenses" placeholder="Enter maintenance expenses">
+    </div>
+
+    <button onclick="calculateYield()">Calculate</button>
+
+    <div id="result"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
